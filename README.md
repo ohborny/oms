@@ -43,3 +43,4 @@ These files cover requirements, architecture, compliance checklists, templates f
 
 - **Official Governance**: Visit the Open Architecture Collaborative Working Group (OACWG) for updates and governance details. Contact via <aflcmc.ase.architectures@us.af.mil>.
 - **Related Standards**: The OMS standard builds on the [Universal Command and Control Interface (UCI)](https://github.com/modular-af/UCI) standard.
+- **Architecture reference**: [UCI concepts architecture diagram](docs/uci-concepts-architecture.md) — systems, subsystems, components, capabilities, and services.
